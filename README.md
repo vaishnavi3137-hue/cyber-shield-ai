@@ -45,7 +45,7 @@ Install the Tesseract OCR application, then run `pip install pytesseract`. If Te
 ## Architecture
 Browser UI → Flask API → scanner modules → explainable result → SQLite persistence → scan history.
 
-## Hackathon roadmap
+##  roadmap
 1. Train and evaluate a phishing classifier on a documented dataset; report precision, recall, F1, and false-positive rate.
 2. Add an optional threat-intelligence provider such as Google Safe Browsing or VirusTotal. Keep API keys server-side in environment variables.
 3. Expand human-manipulation detection for urgency, fear, authority, reward, and credential pressure, with exact text evidence.
@@ -55,4 +55,4 @@ Browser UI → Flask API → scanner modules → explainable result → SQLite p
 ## Privacy and safety
 Do not upload sensitive images. Never commit `.env`, API keys, user uploads, or the SQLite database. A low-risk result does not prove content is safe. Do not expose the development server publicly without hardening.
 
-MIT License — see `LICENSE`.
+
